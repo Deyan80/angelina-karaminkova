@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Angelina Karaminkova — Artist. Model. Dreamer.</title>
+<meta name="description" content="Angelina Karaminkova — international freelance artist, abstract painter & nude model from Bulgaria. Former national tennis champion." />
+<meta property="og:title" content="Angelina Karaminkova — Artist. Model. Dreamer." />
+<meta property="og:description" content="Abstract painter, international freelance artist & nude model. Ex–Bulgarian #1 tennis player. Sofia-based creative." />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:image" content="wide.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Angelina Karaminkova — Artist & Model" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Angelina Karaminkova — Artist. Model. Dreamer." />
+<meta name="twitter:description" content="Abstract painter, international freelance artist & nude model." />
+<meta name="twitter:image" content="wide.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a080c;
+  --bg2: #100d14;
+  --paper: rgba(255,255,255,.04);
+  --paper2: rgba(255,255,255,.07);
+  --line: rgba(255,255,255,.09);
+  --text: #ede8e3;
+  --muted: rgba(237,232,227,.55);
+  --gold: #c9a86c;
+  --gold2: #e0c48a;
+  --gold-soft: rgba(201,168,108,.14);
+  --blush: #b8788a;
+  --blush2: #d49aac;
+  --blush-soft: rgba(184,120,138,.14);
+  --teal: #6a9e8f;
+  --teal-soft: rgba(106,158,143,.13);
+  --shadow: 0 40px 90px rgba(0,0,0,.65);
+  --radius: 20px;
+}
+[data-theme="light"] {
+  --bg: #f5f0ea;
+  --bg2: #fdfaf6;
+  --paper: rgba(20,14,8,.04);
+  --paper2: rgba(20,14,8,.08);
+  --line: rgba(20,14,8,.11);
+  --text: #1a1210;
+  --muted: rgba(26,18,16,.55);
+  --gold: #8a5e20;
+  --gold2: #a07230;
+  --gold-soft: rgba(138,94,32,.12);
+  --blush: #8a3a50;
+  --blush2: #a04e65;
+  --blush-soft: rgba(138,58,80,.11);
+  --teal: #2e6e5e;
+  --teal-soft: rgba(46,110,94,.11);
+  --shadow: 0 24px 56px rgba(16,10,4,.14);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Cormorant Garamond', ui-serif, Georgia, serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 1000px 600px at 0% 0%, rgba(106,158,143,.09), transparent 55%),
+    radial-gradient(ellipse 700px 500px at 100% 20%, rgba(201,168,108,.08), transparent 55%),
+    radial-gradient(ellipse 600px 500px at 40% 100%, rgba(184,120,138,.08), transparent 60%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+  transition: background-color .35s, color .35s;
+  overflow-x: hidden;
+}
+
+/* grain overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .022;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+.wrap { max-width: 1160px; margin: 0 auto; padding: 36px 22px 100px; position: relative; z-index: 1; }
+
+/* ── TOPBAR ── */
+.topbar { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 32px; flex-wrap: wrap; }
+.kicker { font-family: 'Jost', sans-serif; letter-spacing: .32em; text-transform: uppercase; font-size: 9.5px; font-weight: 300; color: var(--teal); margin-bottom: 12px; }
+h1 {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.05;
+  letter-spacing: .01em;
+}
+h1 em { font-style: normal; font-weight: 600; color: var(--gold2); display: block; font-size: .85em; margin-top: 4px; }
+.deck { margin: 16px 0 0; max-width: 52ch; font-family: 'Jost', sans-serif; font-size: 13.5px; font-weight: 300; color: var(--muted); line-height: 1.8; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: flex-end; }
+.pill {
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, var(--paper2), var(--paper));
+  color: var(--text);
+  box-shadow: var(--shadow);
+  border-radius: 999px;
+  min-height: 40px;
+  padding: 9px 20px;
+  font-size: 11.5px;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  letter-spacing: .08em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  transition: transform .16s, border-color .22s, box-shadow .22s;
+}
+.pill:hover { transform: translateY(-2px); border-color: var(--gold); box-shadow: 0 8px 30px rgba(201,168,108,.22); }
+.lang-group { display: inline-flex; border: 1px solid var(--line); background: linear-gradient(145deg, var(--paper2), var(--paper)); border-radius: 999px; overflow: hidden; box-shadow: var(--shadow); }
+.lang-btn { background: transparent; border: none; color: var(--muted); font-family: 'Jost', sans-serif; font-size: 11px; font-weight: 300; letter-spacing: .09em; padding: 9px 17px; cursor: pointer; transition: color .18s, background .18s; min-height: 40px; }
+.lang-btn:not(:last-child) { border-right: 1px solid var(--line); }
+.lang-btn:hover { color: var(--gold); background: var(--gold-soft); }
+.lang-btn.active { color: var(--gold2); background: var(--gold-soft); font-weight: 500; }
+.dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.dot-gold { background: var(--gold); box-shadow: 0 0 0 4px var(--gold-soft); }
+.dot-blush { background: var(--blush); box-shadow: 0 0 0 4px var(--blush-soft); }
+.dot-teal { background: var(--teal); box-shadow: 0 0 0 4px var(--teal-soft); }
+
+/* ── HERO ── */
+.hero-card {
+  border: 1px solid var(--line);
+  background: linear-gradient(170deg, var(--paper2), var(--paper));
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  margin-bottom: 28px;
+}
+.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; }
+.hero-visual { position: relative; overflow: hidden; }
+.hero-visual img { display: block; width: 100%; height: 100%; object-fit: cover; min-height: 720px; object-position: top center; }
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to right, transparent 50%, var(--bg) 100%);
+  pointer-events: none;
+}
+[data-theme="light"] .hero-overlay { background: linear-gradient(to right, transparent 50%, var(--bg2) 100%); }
+.hero-badge {
+  position: absolute; left: 18px; bottom: 18px;
+  padding: 9px 18px; border-radius: 999px;
+  border: 1px solid rgba(201,168,108,.35);
+  background: rgba(10,8,12,.5);
+  color: var(--gold2); backdrop-filter: blur(16px);
+  font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 400; letter-spacing: .22em; text-transform: uppercase;
+}
+[data-theme="light"] .hero-badge { background: rgba(245,240,234,.7); color: var(--gold); border-color: var(--gold); }
+.hero-copy { padding: 44px 38px; display: flex; flex-direction: column; justify-content: center; }
+.lead { font-size: 21px; font-weight: 300; font-style: italic; margin-bottom: 28px; line-height: 1.68; color: var(--text); }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.tag {
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
+  font-family: 'Jost', sans-serif; font-size: 10.5px; font-weight: 300; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+  transition: border-color .2s, color .2s;
+}
+.tag:hover { border-color: var(--gold); color: var(--gold); }
+.tag.gold { border-color: var(--gold-soft); color: var(--gold); background: var(--gold-soft); }
+.tag.blush { border-color: var(--blush-soft); color: var(--blush2); background: var(--blush-soft); }
+.tag.teal { border-color: var(--teal-soft); color: var(--teal); background: var(--teal-soft); }
+.divider-ornament { text-align: center; margin: 20px 0; color: var(--gold); opacity: .4; font-size: 14px; letter-spacing: .5em; }
+
+/* ── ARTICLE BODY ── */
+article { padding: 8px 38px 48px; }
+.section-label {
+  font-family: 'Jost', sans-serif; font-size: 9.5px; letter-spacing: .32em; text-transform: uppercase; color: var(--blush2); font-weight: 400; margin: 40px 0 14px; display: flex; align-items: center; gap: 14px;
+}
+.section-label::before, .section-label::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
+p { margin: 14px 0; font-size: 18.5px; font-weight: 300; line-height: 1.86; }
+.large-p { font-size: 22px; font-style: italic; font-weight: 300; line-height: 1.68; margin: 20px 0; }
+.quote {
+  margin: 32px 0; padding: 26px 30px 26px 32px;
+  border-left: 2px solid var(--gold);
+  border-radius: 16px;
+  background: var(--gold-soft);
+  font-size: 22px; font-style: italic; font-weight: 300; line-height: 1.56;
+  color: var(--text);
+}
+.quote cite { display: block; margin-top: 10px; font-family: 'Jost', sans-serif; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); font-style: normal; }
+
+/* ── FIGURES ── */
+figure { margin: 22px 0; }
+.figure-card {
+  border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+  background: rgba(255,255,255,.02);
+  transition: transform .24s, box-shadow .24s;
+}
+.figure-card:hover { transform: translateY(-4px); box-shadow: 0 22px 55px rgba(0,0,0,.35); }
+.figure-card img { width: 100%; display: block; }
+figcaption { padding: 11px 16px; border-top: 1px solid var(--line); color: var(--muted); font-family: 'Jost', sans-serif; font-size: 11.5px; font-weight: 300; letter-spacing: .06em; font-style: italic; }
+
+/* ── GALLERIES ── */
+.gallery-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+.gallery-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin: 24px 0; }
+.portrait-img { aspect-ratio: 2/3; object-fit: cover; object-position: top center; width: 100%; display: block; }
+.wide-img { width: 100%; display: block; height: 360px; object-fit: cover; object-position: center 25%; }
+
+/* ── FULL GALLERY ── */
+.gallery-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-top: 18px; }
+.gallery-item { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; cursor: pointer; transition: transform .22s, box-shadow .22s, border-color .22s; }
+.gallery-item:hover { transform: translateY(-4px) scale(1.015); box-shadow: 0 22px 55px rgba(0,0,0,.42); border-color: var(--gold); }
+.gallery-item img { width: 100%; display: block; aspect-ratio: 2/3; object-fit: cover; object-position: top center; }
+
+/* ── CONTACT CARD ── */
+.contact-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(145deg, var(--gold-soft), var(--blush-soft));
+  padding: 36px 32px;
+  margin: 36px 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: start;
+}
+.contact-title-label { font-family: 'Jost', sans-serif; font-size: 9.5px; letter-spacing: .32em; text-transform: uppercase; color: var(--gold); font-weight: 400; margin-bottom: 20px; display: block; }
+.contact-item { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; }
+.contact-icon { font-size: 17px; flex-shrink: 0; margin-top: 3px; }
+.contact-info { font-family: 'Jost', sans-serif; font-size: 13.5px; font-weight: 300; line-height: 1.65; }
+.contact-info a { color: var(--gold2); text-decoration: none; transition: color .18s; }
+.contact-info a:hover { color: var(--blush2); }
+.contact-label { font-family: 'Jost', sans-serif; font-size: 9px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; display: block; }
+.qr-box { text-align: center; }
+.qr-box img { width: 150px; height: 150px; border-radius: 12px; border: 1px solid var(--line); background: #fff; padding: 8px; object-fit: contain; }
+.qr-box span { display: block; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-top: 10px; }
+
+/* ── LIGHTBOX ── */
+.lightbox { display: none; position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.92); backdrop-filter: blur(20px); align-items: center; justify-content: center; }
+.lightbox.open { display: flex; }
+.lightbox img { max-height: 92vh; max-width: 92vw; object-fit: contain; border-radius: 12px; box-shadow: 0 40px 120px rgba(0,0,0,.8); }
+.lb-close { position: absolute; top: 20px; right: 24px; background: none; border: 1px solid rgba(255,255,255,.25); color: #fff; font-size: 17px; width: 44px; height: 44px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; transition: border-color .2s; }
+.lb-close:hover { border-color: var(--gold); color: var(--gold); }
+.lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); color: #fff; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 22px; transition: border-color .2s, background .2s; }
+.lb-nav:hover { border-color: var(--gold); background: var(--gold-soft); }
+.lb-nav.prev { left: 20px; }
+.lb-nav.next { right: 20px; }
+
+/* ── DIVIDER ── */
+hr { border: none; border-top: 1px solid var(--line); margin: 36px 0; }
+
+/* ── FOOTER ── */
+.footer-note { margin-top: 48px; font-family: 'Jost', sans-serif; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); opacity: .45; text-align: center; }
+
+/* ── MUSIC PULSE ── */
+.pill.playing .dot-blush { animation: pulse-blush 1.4s ease-in-out infinite; }
+@keyframes pulse-blush { 0%,100% { box-shadow: 0 0 0 4px var(--blush-soft); } 50% { box-shadow: 0 0 0 9px rgba(184,120,138,.28); } }
+
+/* ── RESPONSIVE ── */
+@media (max-width:900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-visual img { min-height: 460px; }
+  .hero-overlay { background: linear-gradient(to bottom, transparent 55%, var(--bg) 100%); }
+  [data-theme="light"] .hero-overlay { background: linear-gradient(to bottom, transparent 55%, var(--bg2) 100%); }
+  .gallery-grid { grid-template-columns: repeat(3,1fr); }
+  .contact-card { grid-template-columns: 1fr; }
+}
+@media (max-width:680px) {
+  .gallery-2, .gallery-3 { grid-template-columns: 1fr; }
+  .hero-copy, article { padding-left: 20px; padding-right: 20px; }
+  h1 { font-size: 30px; }
+  .gallery-grid { grid-template-columns: repeat(2,1fr); }
+  .contact-card { padding: 24px 18px; }
+}
+</style>
+</head>
+
+<body data-theme="dark">
+<div class="wrap">
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div>
+      <p class="kicker" data-i18n="kicker">Artist · Model · Creator · Digital Portrait</p>
+      <h1 id="mainH1">Painter. Model. Free Spirit.<br><em>Angelina Karaminkova</em></h1>
+      <p class="deck" data-i18n="deck">Abstract painter · International freelance artist · Nude model · Ex-Bulgarian #1 tennis player. A soul that creates, performs and defies every label.</p>
+    </div>
+    <div class="actions">
+      <button class="pill" id="musicBtn" onclick="toggleMusic()" type="button" aria-label="Music">
+        <span class="dot dot-blush" aria-hidden="true"></span>
+        <span id="musicLabel">Music: OFF</span>
+      </button>
+      <button class="pill" onclick="toggleTheme()" type="button" aria-label="Toggle theme">
+        <span class="dot dot-gold" aria-hidden="true"></span>
+        <span data-i18n="theme">Theme</span>
+      </button>
+      <div class="lang-group" role="group" aria-label="Language">
+        <button class="lang-btn" data-lang="bg" onclick="setLang('bg')" type="button">БГ</button>
+        <button class="lang-btn active" data-lang="en" onclick="setLang('en')" type="button">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO CARD -->
+  <section class="hero-card">
+    <div class="hero-grid">
+      <div class="hero-visual">
+        <img src="p01.jpg" alt="Angelina Karaminkova – portrait" />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-badge" data-i18n="badge">Artist · Model · Creator</div>
+      </div>
+      <div class="hero-copy">
+        <p class="lead" data-i18n="lead">Nearly twenty years old and already living three lives at once — Angelina Karaminkova paints abstract canvases reminiscent of sacred icons, poses for the camera with disarming confidence, and carries the quiet discipline of a former national champion.</p>
+        <div class="tags">
+          <span class="tag gold" data-i18n="t1">Abstract Painter</span>
+          <span class="tag blush" data-i18n="t2">Nude Model</span>
+          <span class="tag teal" data-i18n="t3">Ex–🇧🇬 #1 Tennis</span>
+          <span class="tag" data-i18n="t4">Digital Creator</span>
+          <span class="tag" data-i18n="t5">Freelance Artist</span>
+          <span class="tag blush" data-i18n="t6">Prints · Icons · Abstract</span>
+        </div>
+        <div class="divider-ornament">— ✦ —</div>
+        <p data-i18n="intro1">Raised near Sofia, shaped by a gifted uncle who painted abstract icons in the Czech Republic, Angelina inherited something rare: an instinct for the sacred geometry hidden inside colour and form.</p>
+        <p data-i18n="intro2">She sells her paintings, exhibits them in Sofia cafés, and says with the certainty of someone who has already figured it out: <em>"I am an artist — I express myself."</em></p>
+      </div>
+    </div>
+
+    <!-- ARTICLE -->
+    <article>
+
+      <!-- Wide hero photo -->
+      <figure class="figure-card" style="margin-bottom:32px;">
+        <img src="wide.jpg" alt="Angelina Karaminkova" class="wide-img" loading="lazy" />
+        <figcaption data-i18n="captionWide">"Being a model offers tremendous dynamism — different goals, different horizons, constant forward motion."</figcaption>
+      </figure>
+
+      <!-- ═══ MODEL SECTION ═══ -->
+      <div class="section-label" data-i18n="s1Title">Through the Lens</div>
+
+      <p class="large-p" data-i18n="s1Lead">The camera doesn't intimidate Angelina. If anything, it invites her.</p>
+      <p data-i18n="s1P1">As an international freelance nude model and digital creator, she approaches every session with the same creative intelligence she brings to painting. The body, in her eyes, is simply another medium — honest, expressive, and endlessly nuanced. Her Patreon following grows with each new series, drawn to the rare quality of someone who is both the artist and the subject.</p>
+      <p data-i18n="s1P2">She is based near Sofia but moves wherever the work takes her — and that restlessness is part of the appeal. Modelling, she says, offers dynamism, travel and a constant stream of new goals. Yet she always returns: to nature, to stillness, to herself.</p>
+
+      <div class="gallery-2">
+        <figure class="figure-card">
+          <img src="p02.jpg" alt="Angelina Karaminkova" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap02">The body as canvas — composed, deliberate, alive.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="p03.jpg" alt="Angelina Karaminkova" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap03">Presence, not performance.</figcaption>
+        </figure>
+      </div>
+
+      <div class="quote">
+        <span data-i18n="quote1">"The modern way of life gives us enormous freedom — to do what we love and actually make a living from it. I am a creative person; that helps me in posing, but I also get swept away by other forms of art."</span>
+        <cite>— Angelina Karaminkova</cite>
+      </div>
+
+      <div class="gallery-3">
+        <figure class="figure-card">
+          <img src="p04.jpg" alt="Angelina Karaminkova" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap04">Light and shadow in conversation.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="p05.jpg" alt="Angelina Karaminkova" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap05">Stillness before the shutter.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="p06.jpg" alt="Angelina Karaminkova" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap06">Every frame, a small story.</figcaption>
+        </figure>
+      </div>
+
+      <!-- ═══ ARTIST SECTION ═══ -->
+      <div class="section-label" data-i18n="s2Title">The Painter's World</div>
+
+      <p class="large-p" data-i18n="s2Lead">Her uncle left Bulgaria for the Czech Republic and spent his life painting abstract icons. Something of his vision passed quietly into her hands.</p>
+      <p data-i18n="s2P1">Angelina's paintings occupy the space where spirituality meets abstraction — layered, luminous works that carry the echo of sacred imagery without belonging to any tradition. She works as a painter, sells her prints internationally, and periodically hangs her canvases in Sofia's cafés, where art and everyday life are allowed to collide.</p>
+      <p data-i18n="s2P2">Her style is deceptively simple to describe: <em>Abstract · Icon-like · Print.</em> But to stand in front of one of her pieces is to understand that these words are merely the coordinates, not the destination.</p>
+
+      <div class="gallery-3">
+        <figure class="figure-card">
+          <img src="p07.jpg" alt="Angelina Karaminkova painting" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap07">Icons for a secular age — abstract, luminous, uncontainable.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="p08.jpg" alt="Angelina Karaminkova art" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap08">The studio as sanctuary.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="p09.jpg" alt="Angelina Karaminkova artwork" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap09">Colour as language, form as feeling.</figcaption>
+        </figure>
+      </div>
+
+      <div class="gallery-2">
+        <figure class="figure-card">
+          <img src="p10.jpg" alt="Angelina Karaminkova with painting" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap10">Selling art is sharing a piece of yourself.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="p11.jpg" alt="Angelina Karaminkova painting detail" loading="lazy" class="portrait-img" />
+          <figcaption data-i18n="cap11">From a Sofia café wall to an international collector's home.</figcaption>
+        </figure>
+      </div>
+
+      <!-- ═══ ATHLETE SECTION ═══ -->
+      <div class="section-label" data-i18n="s3Title">The Discipline Behind the Dream</div>
+
+      <p data-i18n="s3P1">Before the paintings and the photoshoots, there was the court. Angelina held the number one ranking in tennis in Bulgaria — a fact that explains a great deal about who she is: the focused gaze, the physical ease, the capacity to train hard and then let go completely.</p>
+
+      <div class="quote" style="border-left-color: var(--teal); background: var(--teal-soft);">
+        <span data-i18n="quote2">"I like change — it is inevitable, and we must adapt to it. But above all, we must not lose our essence. It is important to remain true to yourself."</span>
+        <cite style="color: var(--teal);">— Angelina Karaminkova, Eva Magazine</cite>
+      </div>
+
+      <p data-i18n="s3P2">She also sings. The point is not to catalogue her gifts but to understand the through-line: Angelina is someone who needs to create, in whatever form is available. Sport, canvas, lens, voice — all are expressions of the same restless, generous energy.</p>
+
+      <!-- ═══ CONTACT CARD ═══ -->
+      <hr />
+      <div class="contact-card">
+        <div>
+          <span class="contact-title-label" data-i18n="contactTitle">Connect with Angelina</span>
+
+          <div class="contact-item">
+            <span class="contact-icon">📸</span>
+            <div class="contact-info">
+              <span class="contact-label">Instagram</span>
+              <a href="https://www.instagram.com/angie_karaminkova" target="_blank" rel="noopener">@angie_karaminkova</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">📘</span>
+            <div class="contact-info">
+              <span class="contact-label">Facebook</span>
+              <a href="https://www.facebook.com/profile.php?id=100090870072427" target="_blank" rel="noopener">Angelina Karaminkova</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">🎨</span>
+            <div class="contact-info">
+              <span class="contact-label">Patreon — Art & Model</span>
+              <a href="https://www.patreon.com/posts/137500314" target="_blank" rel="noopener">patreon.com/angie_karaminkova</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div class="contact-info">
+              <span class="contact-label" data-i18n="locationLabel">Based near</span>
+              Sofia, Bulgaria
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">🌐</span>
+            <div class="contact-info">
+              <span class="contact-label">Press</span>
+              <a href="https://eva.bg/article/47414-Moderni-khora-mezhdu-navika-i-inovatsiyata" target="_blank" rel="noopener">Eva Magazine — Interview</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="qr-box">
+          <a href="tel:+359899831806" style="text-decoration:none;">
+            <div style="width:160px;height:160px;border-radius:16px;border:1px solid var(--line);background:var(--gold-soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:border-color .2s;" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='var(--line)'">
+              <span style="font-size:32px;">📞</span>
+              <span style="font-family:'Jost',sans-serif;font-size:13px;font-weight:400;color:var(--gold2);letter-spacing:.04em;text-align:center;line-height:1.5;">+359 89<br>983 1806</span>
+            </div>
+          </a>
+          <span data-i18n="qrLabel">Call or message</span>
+        </div>
+      </div>
+
+      <!-- FULL GALLERY -->
+      <hr />
+      <div class="section-label" data-i18n="galleryTitle">Gallery</div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" onclick="openLB(0)"><img src="p01.jpg" alt="Gallery 1" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(1)"><img src="p02.jpg" alt="Gallery 2" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(2)"><img src="p03.jpg" alt="Gallery 3" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(3)"><img src="p04.jpg" alt="Gallery 4" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(4)"><img src="p05.jpg" alt="Gallery 5" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(5)"><img src="p06.jpg" alt="Gallery 6" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(6)"><img src="p07.jpg" alt="Gallery 7" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(7)"><img src="p08.jpg" alt="Gallery 8" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(8)"><img src="p09.jpg" alt="Gallery 9" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(9)"><img src="p10.jpg" alt="Gallery 10" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(10)"><img src="p11.jpg" alt="Gallery 11" loading="lazy" /></div>
+        <div class="gallery-item" onclick="openLB(11)" style="aspect-ratio:16/9;"><img src="wide.jpg" alt="Gallery 12" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;object-position:center;" /></div>
+      </div>
+
+      <p class="footer-note" data-i18n="footer">Digital portrait of Angelina Karaminkova · Artist · Model · Creator · Stara Zagora, Bulgaria</p>
+    </article>
+  </section>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="if(event.target===this)closeLB()" role="dialog" aria-modal="true" aria-label="Image preview">
+  <button class="lb-close" onclick="closeLB()" aria-label="Close">✕</button>
+  <button class="lb-nav prev" onclick="prevLB()" aria-label="Previous">‹</button>
+  <img id="lightboxImg" src="" alt="Angelina Karaminkova" />
+  <button class="lb-nav next" onclick="nextLB()" aria-label="Next">›</button>
+</div>
+
+<audio id="bgMusic" preload="none" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+var LANG = 'en';
+var PLAYING = false;
+var LB_IDX = 0;
+
+var H1 = {
+  bg: 'Художник. Модел. Свободен дух.<br><em>Анджелина Караминкова</em>',
+  en: 'Painter. Model. Free Spirit.<br><em>Angelina Karaminkova</em>'
+};
+
+var T = {
+  en: {
+    kicker: 'Artist · Model · Creator · Digital Portrait',
+    deck: 'Abstract painter · International freelance artist · Nude model · Ex-Bulgarian #1 tennis player. A soul that creates, performs and defies every label.',
+    theme: 'Theme', badge: 'Artist · Model · Creator',
+    lead: 'Nearly twenty years old and already living three lives at once — Angelina Karaminkova paints abstract canvases reminiscent of sacred icons, poses for the camera with disarming confidence, and carries the quiet discipline of a former national champion.',
+    t1:'Abstract Painter', t2:'Nude Model', t3:'Ex–🇧🇬 #1 Tennis', t4:'Digital Creator', t5:'Freelance Artist', t6:'Prints · Icons · Abstract',
+    intro1: 'Raised near Sofia, shaped by a gifted uncle who painted abstract icons in the Czech Republic, Angelina inherited something rare: an instinct for the sacred geometry hidden inside colour and form.',
+    intro2: 'She sells her paintings, exhibits them in Sofia cafés, and says with the certainty of someone who has already figured it out: <em>"I am an artist — I express myself."</em>',
+    captionWide: '"Being a model offers tremendous dynamism — different goals, different horizons, constant forward motion."',
+    s1Title: 'Through the Lens',
+    s1Lead: 'The camera doesn\'t intimidate Angelina. If anything, it invites her.',
+    s1P1: 'As an international freelance nude model and digital creator, she approaches every session with the same creative intelligence she brings to painting. The body, in her eyes, is simply another medium — honest, expressive, and endlessly nuanced. Her Patreon following grows with each new series, drawn to the rare quality of someone who is both the artist and the subject.',
+    s1P2: 'She is based near Sofia but moves wherever the work takes her — and that restlessness is part of the appeal. Modelling, she says, offers dynamism, travel and a constant stream of new goals. Yet she always returns: to nature, to stillness, to herself.',
+    cap02:'The body as canvas — composed, deliberate, alive.', cap03:'Presence, not performance.',
+    quote1: '"The modern way of life gives us enormous freedom — to do what we love and actually make a living from it. I am a creative person; that helps me in posing, but I also get swept away by other forms of art."',
+    cap04:'Light and shadow in conversation.', cap05:'Stillness before the shutter.', cap06:'Every frame, a small story.',
+    s2Title: 'The Painter\'s World',
+    s2Lead: 'Her uncle left Bulgaria for the Czech Republic and spent his life painting abstract icons. Something of his vision passed quietly into her hands.',
+    s2P1: 'Angelina\'s paintings occupy the space where spirituality meets abstraction — layered, luminous works that carry the echo of sacred imagery without belonging to any tradition. She works as a painter, sells her prints internationally, and periodically hangs her canvases in Sofia\'s cafés, where art and everyday life are allowed to collide.',
+    s2P2: 'Her style is deceptively simple to describe: <em>Abstract · Icon-like · Print.</em> But to stand in front of one of her pieces is to understand that these words are merely the coordinates, not the destination.',
+    cap07:'Icons for a secular age — abstract, luminous, uncontainable.', cap08:'The studio as sanctuary.', cap09:'Colour as language, form as feeling.',
+    cap10:'Selling art is sharing a piece of yourself.', cap11:'From a Sofia café wall to an international collector\'s home.',
+    s3Title: 'The Discipline Behind the Dream',
+    s3P1: 'Before the paintings and the photoshoots, there was the court. Angelina held the number one ranking in tennis in Bulgaria — a fact that explains a great deal about who she is: the focused gaze, the physical ease, the capacity to train hard and then let go completely.',
+    quote2: '"I like change — it is inevitable, and we must adapt to it. But above all, we must not lose our essence. It is important to remain true to yourself."',
+    s3P2: 'She also sings. The point is not to catalogue her gifts but to understand the through-line: Angelina is someone who needs to create, in whatever form is available. Sport, canvas, lens, voice — all are expressions of the same restless, generous energy.',
+    contactTitle: 'Connect with Angelina',
+    locationLabel: 'Based near',
+    qrLabel: 'Call or message',
+    galleryTitle: 'Gallery',
+    footer: 'Digital portrait of Angelina Karaminkova · Artist · Model · Creator · Stara Zagora, Bulgaria',
+    musicOn: '♪ Music: ON', musicOff: 'Music: OFF'
+  },
+  bg: {
+    kicker: 'Художник · Модел · Творец · Дигитален Портрет',
+    deck: 'Абстрактен художник · Международен фрийланс артист · Нюд модел · Бивш №1 тенисист на България. Душа, която твори, изпълнява и отказва всякакъв етикет.',
+    theme: 'Тема', badge: 'Художник · Модел · Творец',
+    lead: 'Почти на 20 години и вече живее три живота едновременно — Анджелина Караминкова рисува абстрактни платна, наподобяващи свещени икони, позира пред обектива с обезоръжаваща увереност и носи тихата дисциплина на бивш национален шампион.',
+    t1:'Абстрактен художник', t2:'Нюд модел', t3:'Екс №1 🇧🇬 тенис', t4:'Дигитален творец', t5:'Фрийланс артист', t6:'Принтове · Икони · Абстракт',
+    intro1: 'Отгледана близо до София, формирана от надарен чичо, рисувал абстрактни икони в Чехия, Анджелина е наследила нещо рядко: инстинкт за свещената геометрия, скрита в цвят и форма.',
+    intro2: 'Продава картините си, излага ги из кафенетата на София и казва с увереността на човек, открил своя път: <em>"Артист съм — изразявам себе си."</em>',
+    captionWide: '"Да си модел е работа с огромна динамика — различни цели, различни хоризонти, постоянно движение напред."',
+    s1Title: 'Пред обектива',
+    s1Lead: 'Камерата не плаши Анджелина. По-скоро я кани.',
+    s1P1: 'Като международен фрийланс нюд модел и дигитален творец, тя подхожда към всяка сесия със същата творческа интелигентност, с която рисува. Тялото, в нейните очи, е просто още едно средство — честно, изразително и безкрайно нюансирано.',
+    s1P2: 'Базирана е близо до София, но се движи навсякъде, където работата я отведе. Моделингът, казва тя, предлага динамика, пътувания и постоянен поток от нови цели. Но тя винаги се връща: към природата, към тишината, към себе си.',
+    cap02:'Тялото като платно — композирано, съзнателно, живо.', cap03:'Присъствие, не представление.',
+    quote1: '"Съвременният начин на живот ни дава много свобода да правим каквото обичаме и реално да изкарваме прехраната си с това. Аз съм творческа личност — това ми помага в позирането, но се увличам и по други видове изкуство."',
+    cap04:'Светлина и сянка в диалог.', cap05:'Тишина преди затвора.', cap06:'Всеки кадър — малка история.',
+    s2Title: 'Светът на художника',
+    s2Lead: 'Нейният чичо замина за Чехия и прекара живота си в рисуване на абстрактни икони. Нещо от неговото виждане премина тихо в нейните ръце.',
+    s2P1: 'Картините на Анджелина обитават пространството, където духовността среща абстракцията — наслоени, светещи творби, носещи ехото на свещени образи, без да принадлежат към нито една традиция. Работи като художник, продава принтове международно и периодично окачва платна в кафенетата на София.',
+    s2P2: 'Стилът й е измамно прост за описване: <em>Абстракт · Икони · Принт.</em> Но да застанеш пред някоя от творбите й означава да разбереш, че тези думи са само координатите, не дестинацията.',
+    cap07:'Икони за светска епоха — абстрактни, светещи, неудържими.', cap08:'Студиото като светилище.', cap09:'Цветът като език, формата като усещане.',
+    cap10:'Да продадеш изкуство е да споделиш частица от себе си.', cap11:'От стената на едно кафене в София до колекционер по света.',
+    s3Title: 'Дисциплината зад мечтата',
+    s3P1: 'Преди картините и фотосесиите — е имало корт. Анджелина е държала номер едно в тениса за България. Факт, обясняващ много: съсредоточения поглед, физическото спокойствие, способността да тренира с пълна отдаденост и после да пусне.',
+    quote2: '"Харесвам промяната — тя е неизбежна, трябва да се адаптираме към нея. Но преди всичко да не губим своята същност. Важно е човек да остане верен на себе си."',
+    s3P2: 'Тя и пее. Въпросът не е да каталогизираме талантите й, а да разберем нишката: Анджелина е човек, на когото му трябва да твори — в каквато форма е налична. Спорт, платно, обектив, глас — всичко е израз на едната и съща неспокойна, щедра енергия.',
+    contactTitle: 'Свържете се с Анджелина',
+    locationLabel: 'Базирана близо до',
+    qrLabel: 'Обади се или пиши',
+    galleryTitle: 'Галерия',
+    footer: 'Дигитален портрет на Анджелина Караминкова · Художник · Модел · Творец · Стара Загора, България',
+    musicOn: '♪ Музика: ON', musicOff: 'Музика: OFF'
+  }
+};
+
+function setLang(lang) {
+  if (!T[lang]) lang = 'en';
+  LANG = lang;
+  var d = T[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i18n]').forEach(function(el) {
+    var key = el.getAttribute('data-i18n');
+    if (d[key] !== undefined) el.innerHTML = d[key];
+  });
+  var h1 = document.getElementById('mainH1');
+  if (h1) h1.innerHTML = H1[lang] || H1['en'];
+  document.querySelectorAll('.lang-btn').forEach(function(b) {
+    b.className = b.getAttribute('data-lang') === lang ? 'lang-btn active' : 'lang-btn';
+  });
+  var ml = document.getElementById('musicLabel');
+  if (ml) ml.innerHTML = PLAYING ? d.musicOn : d.musicOff;
+  try { localStorage.setItem('angie-lang', lang); } catch(e) {}
+}
+
+function toggleTheme() {
+  var cur = document.body.getAttribute('data-theme') || 'dark';
+  var nxt = cur === 'light' ? 'dark' : 'light';
+  document.body.setAttribute('data-theme', nxt);
+  try { localStorage.setItem('angie-theme', nxt); } catch(e) {}
+}
+
+function toggleMusic() {
+  var music = document.getElementById('bgMusic');
+  var ml = document.getElementById('musicLabel');
+  var btn = document.getElementById('musicBtn');
+  var d = T[LANG] || T['en'];
+  if (!music) return;
+  if (PLAYING) {
+    music.pause(); PLAYING = false;
+    if (ml) ml.innerHTML = d.musicOff;
+    if (btn) btn.classList.remove('playing');
+  } else {
+    music.currentTime = 0;
+    var p = music.play();
+    if (p && typeof p.then === 'function') {
+      p.then(function() {
+        PLAYING = true;
+        if (ml) ml.innerHTML = d.musicOn;
+        if (btn) btn.classList.add('playing');
+      }).catch(function() { PLAYING = false; if (ml) ml.innerHTML = d.musicOff; });
+    } else {
+      PLAYING = true;
+      if (ml) ml.innerHTML = d.musicOn;
+      if (btn) btn.classList.add('playing');
+    }
+  }
+}
+
+var LB_IMGS = ['p01.jpg','p02.jpg','p03.jpg','p04.jpg','p05.jpg','p06.jpg','p07.jpg','p08.jpg','p09.jpg','p10.jpg','p11.jpg','wide.jpg'];
+function openLB(idx) {
+  LB_IDX = idx;
+  document.getElementById('lightboxImg').src = LB_IMGS[idx] || '';
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLB() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function prevLB() {
+  LB_IDX = (LB_IDX - 1 + LB_IMGS.length) % LB_IMGS.length;
+  document.getElementById('lightboxImg').src = LB_IMGS[LB_IDX];
+}
+function nextLB() {
+  LB_IDX = (LB_IDX + 1) % LB_IMGS.length;
+  document.getElementById('lightboxImg').src = LB_IMGS[LB_IDX];
+}
+document.addEventListener('keydown', function(e) {
+  if (!document.getElementById('lightbox').classList.contains('open')) return;
+  if (e.key === 'Escape') closeLB();
+  if (e.key === 'ArrowLeft') prevLB();
+  if (e.key === 'ArrowRight') nextLB();
+});
+
+(function init() {
+  try { var t = localStorage.getItem('angie-theme'); if (t) document.body.setAttribute('data-theme', t); } catch(e) {}
+  var l = 'en';
+  try { l = localStorage.getItem('angie-lang') || 'en'; } catch(e) {}
+  setLang(l);
+})();
+</script>
+</body>
+</html>
